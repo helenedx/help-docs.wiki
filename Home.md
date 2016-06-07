@@ -1,12 +1,12 @@
 ## Create Customized Mobile Coupons
 Don’t you love to receive personalized content, specifically with your name? Well, here is a tip to generate customized mobile passes per user, by putting into good use your CRM data base and by distributing your passes using a CSV file.
 
-**CREATE YOUR TEMPLATE:**
+**1. CREATE YOUR TEMPLATE:**
 - Select the type of pass of your choosing
--  Define the template according to your brand look & feel and go to ´Create Campaign´ 
+-  Define the template according to your brand look & feel and go to `Create Campaign` 
 
-**PASS CONTENT:**
-In the section “Pass Content”, you need to define the **type of content:** 
+**2. PASS CONTENT:**
+In the section “Pass Content", you need to define the **type of content:** 
 
 foto
 
@@ -15,8 +15,9 @@ Select ´CSV Custom´ if you want these fields to be personalized, meaning the v
 Then, you need to define the value of the **Tag**. The tag will have the same than the label. 
 Ex: Label is: _First Name_ then the tag will be: _firstname_ 
 foto
+If you decide to upload your own codes for the barcode, in the `type of code` you need to choose `Custom (CSV)`
 
-**CAMPAIGN DETAILS / UPLOAD CONTACTS:**
+**3. CAMPAIGN DETAILS / UPLOAD CONTACTS:**
 
 Once your campaign has been published, you can see the main characteristics regarding your campaign such as the weblink to share your pass, the statistics and the main action buttons, among other features. 
 
@@ -25,7 +26,9 @@ Once your campaign has been published, you can see the main characteristics rega
 - Download the CSV File. When you open the file, you will have the default tags appearing and the ones you defined on the _Pass Content _section. 
 - Insert your content. **Make sure you do not have HTML code, links, spaces, empty columns**
 - Save the file as CSV and back to the [Passworks](https://www.passworks.io) Platform select _Chose file_ and select your CSV file.
-- The platform is going to start doing the import of the contact
+- The platform is going to start doing the import of the contact and your information will be displayed.
+
+**4. DISTRIBUTION**
 
 To generate the passes ﻿﻿﻿select "Contacts" and then "Upload Contact List".
 Download the Spreadsheet where your CSV fields will appear (Phone number column is not mandatory and be deleted)
