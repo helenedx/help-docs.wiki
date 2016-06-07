@@ -1,4 +1,4 @@
-### Which Stats are available on the platform regarding your campaign
+### Which Stats are available on the platform regarding your campaign?
 
 With [Passworks](https://www.passworks.io) platform, you have access to several data in real time regarding your campaign.
 The stats are available in the `campaign details`section.
