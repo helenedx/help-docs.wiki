@@ -27,12 +27,20 @@ Once your campaign has been published, you can see the main characteristics rega
 - Save the file as CSV and back to the [Passworks](https://www.passworks.io) Platform select `Chose file` and select your CSV file.
 - The platform is going to start doing the import of the contact and your information will be displayed.
 
-**4. DISTRIBUTION**
+**4. DISTRIBUTION:**
 
 You have the possibility to send the passes by email via [Passworks](https://www.passworks.io) or just to send the passes directly to you
 - To generate the passes ﻿﻿﻿select "Contacts" and then "Upload Contact List".
 
-4.1 Distribution via Passworks platform: the platform will send you a CSV file with the fields you selected
+4.1 Send the information directly to your email: the platform will send you a CSV file with the fields you selected
 - Click on `contact list`
 - Select Èxport`
 - The fields you want to choose typically are: `barcode` if you have customized the barcodes, your CSV fields (in this exemple, we have `first name` and `surname`, the `page url` which is the link of the pass and the `email`
+- Click on Èxport and send it`
+
+4.2 Distribution via Passworks platform: this option enables you to create the template directly on the [Passworks](https://www.passworks.io) platform and send the mail with the custom mobile coupon directly to your customers.
+- Select `Template`
+- Choose `email template`
+- Create your template with the custom fields you want to insert in the mail
+- Click on `save template``
+- Select `Send`. You are ready to send your email to your clients with the customized mobile coupon!
