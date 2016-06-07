@@ -8,7 +8,7 @@ Don’t you love to receive personalized content, specifically with your name? W
 ### 2 - PASS CONTENT
 In the section “Pass Content", you need to define the _type of field_:
 
-foto
+![imagem1](csv-spreadsheet.png)
 
 - Select `CSV Custom` if you want these fields to be personalized, meaning the value is different for each pass (eg. client name). By defining CSV Custom type of fields, when you update the pass, these fields will remain personalized with the original content.
 - Then, you need to define the value of the `Tag`. **The tag needs to be equal to the label content**. 
