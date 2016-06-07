@@ -6,30 +6,30 @@ Don’t you love to receive personalized content, specifically with your name? W
 -  Define the template according to your brand look & feel and go to `Create Campaign` 
 
 **2. PASS CONTENT:**
-In the section “Pass Content", you need to define the **type of content:** 
+In the section “Pass Content", you need to define the _type of field_:
 
 foto
 
-Select `CSV Custom` if you want these fields to be personalized, meaning the value is different for each pass (eg. client name). By defining CSV Custom type of fields, when you update the pass, these fields will remain personalized with the original content.
-
-Then, you need to define the value of the `Tag`. **The tag needs to be equal to the label content**. 
+- Select `CSV Custom` if you want these fields to be personalized, meaning the value is different for each pass (eg. client name). By defining CSV Custom type of fields, when you update the pass, these fields will remain personalized with the original content.
+- Then, you need to define the value of the `Tag`. **The tag needs to be equal to the label content**. 
 Ex: Label is: _First Name_ then the tag will be: _firstname_ 
 foto
-If you decide to upload your own codes for the barcode, in the `type of code` you need to choose `Custom (CSV)`
+- If you decide to upload your own codes for the barcode, in the `type of code` you need to choose `Custom (CSV)`
 
 **3. CAMPAIGN DETAILS / UPLOAD CONTACTS:**
 
 Once your campaign has been published, you can see the main characteristics regarding your campaign such as the weblink to share your pass, the statistics and the main action buttons, among other features. 
 
-- Select _“Deliver via Email & SMS”_. This will send you to a new page for you to define your SMS/Email distribution settings.
-- Click on _Contact List_ and select _Import_ 
+- Select `Deliver via Email & SMS`. This will send you to a new page for you to define your SMS/Email distribution settings.
+- Click on `Contact List` and select `Import` 
 - Download the CSV File. When you open the file, you will have the default tags appearing and the ones you defined on the _Pass Content _section. 
 - Insert your content. **Make sure you do not have HTML code, links, spaces, empty columns**
-- Save the file as CSV and back to the [Passworks](https://www.passworks.io) Platform select _Chose file_ and select your CSV file.
+- Save the file as CSV and back to the [Passworks](https://www.passworks.io) Platform select `Chose file` and select your CSV file.
 - The platform is going to start doing the import of the contact and your information will be displayed.
 
 **4. DISTRIBUTION**
 
-To generate the passes ﻿﻿﻿select "Contacts" and then "Upload Contact List".
-Download the Spreadsheet where your CSV fields will appear (Phone number column is not mandatory and be deleted)
+You have the possibility to send the passes by email via [Passworks](https://www.passworks.io) or just to send the passes directly to you
+- To generate the passes ﻿﻿﻿select "Contacts" and then "Upload Contact List".
+- Download the Spreadsheet where your CSV fields will appear (Phone number column is not mandatory and be deleted)
 Fill-in the columns of the Excel
