@@ -2,7 +2,7 @@
 Don’t you love to receive personalized content, specifically with your name? Well, here is a tip to generate customized mobile passes per user, by putting into good use your CRM data base and by distributing your passes using a CSV file.
 
 **1. CREATE YOUR TEMPLATE:**
-- Select the type of pass of your choosing
+- Select the type of pass of your choosing in the section `create template`
 -  Define the template according to your brand look & feel and go to `Create Campaign` 
 
 **2. PASS CONTENT:**
@@ -31,5 +31,8 @@ Once your campaign has been published, you can see the main characteristics rega
 
 You have the possibility to send the passes by email via [Passworks](https://www.passworks.io) or just to send the passes directly to you
 - To generate the passes ﻿﻿﻿select "Contacts" and then "Upload Contact List".
-- Download the Spreadsheet where your CSV fields will appear (Phone number column is not mandatory and be deleted)
-Fill-in the columns of the Excel
+
+4.1 Distribution via Passworks platform: the platform will send you a CSV file with the fields you selected
+- Click on `contact list`
+- Select Èxport`
+- The fields you want to choose typically are: `barcode` if you have customized the barcodes, your CSV fields (in this exemple, we have `first name` and `surname`, the `page url` which is the link of the pass and the `email`
