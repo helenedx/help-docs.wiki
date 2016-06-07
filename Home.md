@@ -1,15 +1,32 @@
 ## Create Customized Mobile Coupons
 Don’t you love to receive personalized content, specifically with your name? Well, here is a tip to generate customized mobile passes per user, by putting into good use your CRM data base and by distributing your passes using a CSV file.
 
-**DASHBOARD:**
+**CREATE YOUR TEMPLATE:**
 - Select the type of pass of your choosing
 -  Define the template according to your brand look & feel and go to ´Create Campaign´ 
--  Add the content to your pass.
 
 **PASS CONTENT:**
- On the “Pass Content” step, you need to define the **type of content:** 
+In the section “Pass Content”, you need to define the **type of content:** 
+
 foto
+
 Select ´CSV Custom´ if you want these fields to be personalized, meaning the value is different for each pass (eg. client name). By defining CSV Custom type of fields, when you update the pass, these fields will remain personalized with the original content.
+
 Then, you need to define the value of the **Tag**. The tag will have the same than the label. 
 Ex: Label is: _First Name_ then the tag will be: _firstname_ 
 foto
+
+**CAMPAIGN DETAILS / UPLOAD CONTACTS:**
+
+Once your campaign has been published, you can see the main characteristics regarding your campaign such as the weblink to share your pass, the statistics and the main action buttons, among other features. 
+
+- Select _“Deliver via Email & SMS”_. This will send you to a new page for you to define your SMS/Email distribution settings.
+- Click on _Contact List_ and select _Import_ 
+- Download the CSV File. When you open the file, you will have the default tags appearing and the ones you defined on the _Pass Content _section. 
+- Insert your content. **Make sure you do not have HTML code, links, spaces, empty columns**
+- Save the file as CSV and back to the [Passworks](https://www.passworks.io) Platform select _Chose file_ and select your CSV file.
+- The platform is going to start doing the import of the contact
+
+To generate the passes ﻿﻿﻿select "Contacts" and then "Upload Contact List".
+Download the Spreadsheet where your CSV fields will appear (Phone number column is not mandatory and be deleted)
+Fill-in the columns of the Excel
