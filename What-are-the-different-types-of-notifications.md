@@ -32,6 +32,6 @@ Passworks Notifications for a beacon image
 - Small messages that you can send to your clients to inform them about a new campaign, pass update, end of a promotion, reminder. 
 - They are not associated to any location, they are simple push notifications. 
 through the update of a campaign/pass but are not associated to any location. Since it's just the message, the pass will not be shown on the lock screen which gives you more space for your message.
-- Consumers need to have wifi to receive the push notifications.
+- Consumers need to have `wifi or 3G` to receive the push notifications.
 
 Passworks Push notifications image
